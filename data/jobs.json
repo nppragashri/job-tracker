@@ -1,74 +1,32 @@
 {
-  "generated_at": "2026-11-28T08:17:58+00:00",
-  "generated_date": "2026-11-28",
+  "generated_at": "2026-11-29T07:51:06+00:00",
+  "generated_date": "2026-11-29",
   "counts": {
-    "total": 19,
-    "new_today": 3,
-    "closed_since_last_run": 0,
+    "total": 18,
+    "new_today": 1,
+    "closed_since_last_run": 2,
     "by_source": {
       "Greenhouse": 2,
       "Lever": 4,
       "Ashby": 0,
-      "Wellfound": 13
+      "Wellfound": 12
     }
   },
   "note": "Roles filtered to non-senior, non-internship titles in India or remote. Wellfound entries are best-effort scrapes and may be missing if the run was blocked.",
   "jobs": [
     {
-      "id": "492e5b841c43",
-      "company": "Meesho",
-      "title": "Software Engineer I - Backend  (Kirana Club)",
-      "url": "https://jobs.lever.co/meesho/73db1822-f3de-4f9f-a2b3-944ea0b03702",
-      "source": "Lever",
-      "location": "Bangalore, Karnataka",
-      "comp": "",
-      "years_required": 1,
-      "experience": "1 yr asked",
-      "posted": "2026-11-18",
-      "first_seen": "2026-11-28",
-      "is_new": true
-    },
-    {
-      "id": "bc5e3f05cfa4",
-      "company": "Oribah",
-      "title": "Backend Engineer – Node.js / TypeScript, AWS (Founding Team)",
-      "url": "https://wellfound.com/jobs/5137711-founding-backend-engineer-node-js-typescript-aws-ai-platform-clone",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 2,
-      "experience": "2 yrs asked",
-      "posted": "",
-      "first_seen": "2026-11-28",
-      "is_new": true
-    },
-    {
-      "id": "e8113840d666",
-      "company": "Oribah",
-      "title": "Founding Backend Engineer – Node.js / TypeScript, AWS, AI Platform",
-      "url": "https://wellfound.com/jobs/5137475-founding-backend-engineer-node-js-typescript-aws-ai-platform",
+      "id": "5bf5510ce344",
+      "company": "ChiefPulse",
+      "title": "Founding Engineer (AI / Multi-Agent Systems)",
+      "url": "https://wellfound.com/jobs/4521046-co-founder-gtm-sales-clone",
       "source": "Wellfound",
       "location": "Bengaluru",
       "comp": "",
       "years_required": null,
       "experience": "junior title, no band stated",
       "posted": "",
-      "first_seen": "2026-11-28",
+      "first_seen": "2026-11-29",
       "is_new": true
-    },
-    {
-      "id": "574cb3615019",
-      "company": "BIZTELAI TECHNOLOGIES",
-      "title": "Junior Software Engineer – Full Stack / AI",
-      "url": "https://wellfound.com/jobs/5014381-junior-software-engineer-full-stack-ai",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": null,
-      "experience": "junior title, no band stated",
-      "posted": "",
-      "first_seen": "2026-11-08",
-      "is_new": false
     },
     {
       "id": "3bc631a91103",
@@ -155,6 +113,20 @@
       "is_new": false
     },
     {
+      "id": "492e5b841c43",
+      "company": "Meesho",
+      "title": "Software Engineer I - Backend  (Kirana Club)",
+      "url": "https://jobs.lever.co/meesho/73db1822-f3de-4f9f-a2b3-944ea0b03702",
+      "source": "Lever",
+      "location": "Bangalore, Karnataka",
+      "comp": "",
+      "years_required": 1,
+      "experience": "1 yr asked",
+      "posted": "2026-11-18",
+      "first_seen": "2026-11-28",
+      "is_new": false
+    },
+    {
       "id": "806fc00aee24",
       "company": "Nexera",
       "title": "Founding Engineer",
@@ -166,6 +138,34 @@
       "experience": "junior title, no band stated",
       "posted": "",
       "first_seen": "2026-08-14",
+      "is_new": false
+    },
+    {
+      "id": "bc5e3f05cfa4",
+      "company": "Oribah",
+      "title": "Backend Engineer – Node.js / TypeScript, AWS (Founding Team)",
+      "url": "https://wellfound.com/jobs/5137711-founding-backend-engineer-node-js-typescript-aws-ai-platform-clone",
+      "source": "Wellfound",
+      "location": "Bengaluru",
+      "comp": "",
+      "years_required": 2,
+      "experience": "2 yrs asked",
+      "posted": "",
+      "first_seen": "2026-11-28",
+      "is_new": false
+    },
+    {
+      "id": "e8113840d666",
+      "company": "Oribah",
+      "title": "Founding Backend Engineer – Node.js / TypeScript, AWS, AI Platform",
+      "url": "https://wellfound.com/jobs/5137475-founding-backend-engineer-node-js-typescript-aws-ai-platform",
+      "source": "Wellfound",
+      "location": "Bengaluru",
+      "comp": "",
+      "years_required": null,
+      "experience": "junior title, no band stated",
+      "posted": "",
+      "first_seen": "2026-11-28",
       "is_new": false
     },
     {
@@ -208,20 +208,6 @@
       "experience": "1 yr asked",
       "posted": "2026-11-19",
       "first_seen": "2026-11-20",
-      "is_new": false
-    },
-    {
-      "id": "3b519d52add6",
-      "company": "Songbird Fusion Labs",
-      "title": "Software Engineer",
-      "url": "https://wellfound.com/jobs/5067375-software-engineer",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 1,
-      "experience": "1 yr asked",
-      "posted": "",
-      "first_seen": "2026-11-14",
       "is_new": false
     },
     {
