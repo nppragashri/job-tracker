@@ -1,19 +1,33 @@
 {
-  "generated_at": "2026-12-01T16:29:28+00:00",
-  "generated_date": "2026-12-01",
+  "generated_at": "2026-12-02T21:54:53+00:00",
+  "generated_date": "2026-12-02",
   "counts": {
-    "total": 20,
-    "new_today": 10,
-    "closed_since_last_run": 7,
+    "total": 19,
+    "new_today": 1,
+    "closed_since_last_run": 2,
     "by_source": {
       "Greenhouse": 2,
       "Lever": 3,
       "Ashby": 0,
-      "Wellfound": 15
+      "Wellfound": 14
     }
   },
   "note": "Roles filtered to non-senior, non-internship titles in India or remote. Wellfound entries are best-effort scrapes and may be missing if the run was blocked.",
   "jobs": [
+    {
+      "id": "edf81fe2b971",
+      "company": "AccioJob",
+      "title": "Software Engineer (Backend)",
+      "url": "https://wellfound.com/jobs/5153831-forward-deployed-engineer-solutions-engineer-clone",
+      "source": "Wellfound",
+      "location": "Bengaluru",
+      "comp": "",
+      "years_required": 2,
+      "experience": "2 yrs asked",
+      "posted": "",
+      "first_seen": "2026-12-02",
+      "is_new": true
+    },
     {
       "id": "08317908cf47",
       "company": "Ariveguru Technology Solutions",
@@ -26,7 +40,7 @@
       "experience": "2 yrs asked",
       "posted": "",
       "first_seen": "2026-12-01",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "510398b0600f",
@@ -40,7 +54,7 @@
       "experience": "1 yr asked",
       "posted": "",
       "first_seen": "2026-12-01",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "15c2b534ec67",
@@ -54,105 +68,7 @@
       "experience": "2 yrs asked",
       "posted": "",
       "first_seen": "2026-12-01",
-      "is_new": true
-    },
-    {
-      "id": "e3af2daa9947",
-      "company": "Indihood",
-      "title": "Software Engineer",
-      "url": "https://wellfound.com/jobs/586827-software-engineer",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 2,
-      "experience": "2 yrs asked",
-      "posted": "",
-      "first_seen": "2026-12-01",
-      "is_new": true
-    },
-    {
-      "id": "e5907aa0586f",
-      "company": "Karnival",
-      "title": "Java Back-End Developer (1 to 3 Years) (SAAS Startup)",
-      "url": "https://wellfound.com/jobs/3166446-java-back-end-developer-1-to-3-years-saas-startup",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 1,
-      "experience": "1 yr asked",
-      "posted": "",
-      "first_seen": "2026-12-01",
-      "is_new": true
-    },
-    {
-      "id": "de624dce8783",
-      "company": "Persius",
-      "title": "Software Engineer",
-      "url": "https://wellfound.com/jobs/309142-software-engineer",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 2,
-      "experience": "2 yrs asked",
-      "posted": "",
-      "first_seen": "2026-12-01",
-      "is_new": true
-    },
-    {
-      "id": "7e2f9aad5b59",
-      "company": "Quixta",
-      "title": "Junior Backend &amp; Data Developer",
-      "url": "https://wellfound.com/jobs/4943182-junior-backend-data-developer",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 1,
-      "experience": "1 yr asked",
-      "posted": "",
-      "first_seen": "2026-12-01",
-      "is_new": true
-    },
-    {
-      "id": "9492721843aa",
-      "company": "Quixta",
-      "title": "Mid-Level Backend, Data &amp; ML Developer",
-      "url": "https://wellfound.com/jobs/4943178-mid-level-backend-data-ml-developer",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 2,
-      "experience": "2 yrs asked",
-      "posted": "",
-      "first_seen": "2026-12-01",
-      "is_new": true
-    },
-    {
-      "id": "3225072cce23",
-      "company": "Shipthis Inc",
-      "title": "Software Engineer",
-      "url": "https://wellfound.com/jobs/4748564-software-engineer",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 1,
-      "experience": "1 yr asked",
-      "posted": "",
-      "first_seen": "2026-12-01",
-      "is_new": true
-    },
-    {
-      "id": "a903c2d57ead",
-      "company": "Tracxn",
-      "title": "Backend Developer",
-      "url": "https://wellfound.com/jobs/4632678-backend-developer",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 2,
-      "experience": "2 yrs asked",
-      "posted": "",
-      "first_seen": "2026-12-01",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2682bcf56e76",
@@ -180,6 +96,34 @@
       "experience": "2 yrs asked",
       "posted": "",
       "first_seen": "2026-10-04",
+      "is_new": false
+    },
+    {
+      "id": "e3af2daa9947",
+      "company": "Indihood",
+      "title": "Software Engineer",
+      "url": "https://wellfound.com/jobs/586827-software-engineer",
+      "source": "Wellfound",
+      "location": "Bengaluru",
+      "comp": "",
+      "years_required": 2,
+      "experience": "2 yrs asked",
+      "posted": "",
+      "first_seen": "2026-12-01",
+      "is_new": false
+    },
+    {
+      "id": "e5907aa0586f",
+      "company": "Karnival",
+      "title": "Java Back-End Developer (1 to 3 Years) (SAAS Startup)",
+      "url": "https://wellfound.com/jobs/3166446-java-back-end-developer-1-to-3-years-saas-startup",
+      "source": "Wellfound",
+      "location": "Bengaluru",
+      "comp": "",
+      "years_required": 1,
+      "experience": "1 yr asked",
+      "posted": "",
+      "first_seen": "2026-12-01",
       "is_new": false
     },
     {
@@ -225,6 +169,34 @@
       "is_new": false
     },
     {
+      "id": "7e2f9aad5b59",
+      "company": "Quixta",
+      "title": "Junior Backend &amp; Data Developer",
+      "url": "https://wellfound.com/jobs/4943182-junior-backend-data-developer",
+      "source": "Wellfound",
+      "location": "Bengaluru",
+      "comp": "",
+      "years_required": 1,
+      "experience": "1 yr asked",
+      "posted": "",
+      "first_seen": "2026-12-01",
+      "is_new": false
+    },
+    {
+      "id": "9492721843aa",
+      "company": "Quixta",
+      "title": "Mid-Level Backend, Data &amp; ML Developer",
+      "url": "https://wellfound.com/jobs/4943178-mid-level-backend-data-ml-developer",
+      "source": "Wellfound",
+      "location": "Bengaluru",
+      "comp": "",
+      "years_required": 2,
+      "experience": "2 yrs asked",
+      "posted": "",
+      "first_seen": "2026-12-01",
+      "is_new": false
+    },
+    {
       "id": "9fb3a3f8e662",
       "company": "Rubrik",
       "title": "Software Engineer - Cloud Native Protection",
@@ -264,6 +236,20 @@
       "experience": "2 yrs asked",
       "posted": "2026-10-27",
       "first_seen": "2026-10-28",
+      "is_new": false
+    },
+    {
+      "id": "a903c2d57ead",
+      "company": "Tracxn",
+      "title": "Backend Developer",
+      "url": "https://wellfound.com/jobs/4632678-backend-developer",
+      "source": "Wellfound",
+      "location": "Bengaluru",
+      "comp": "",
+      "years_required": 2,
+      "experience": "2 yrs asked",
+      "posted": "",
+      "first_seen": "2026-12-01",
       "is_new": false
     },
     {
