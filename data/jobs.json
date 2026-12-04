@@ -1,31 +1,59 @@
 {
-  "generated_at": "2026-12-02T21:54:53+00:00",
-  "generated_date": "2026-12-02",
+  "generated_at": "2026-12-04T01:21:38+00:00",
+  "generated_date": "2026-12-04",
   "counts": {
-    "total": 19,
-    "new_today": 1,
-    "closed_since_last_run": 2,
+    "total": 21,
+    "new_today": 3,
+    "closed_since_last_run": 1,
     "by_source": {
-      "Greenhouse": 2,
+      "Greenhouse": 3,
       "Lever": 3,
       "Ashby": 0,
-      "Wellfound": 14
+      "Wellfound": 15
     }
   },
   "note": "Roles filtered to non-senior, non-internship titles in India or remote. Wellfound entries are best-effort scrapes and may be missing if the run was blocked.",
   "jobs": [
     {
-      "id": "edf81fe2b971",
-      "company": "AccioJob",
-      "title": "Software Engineer (Backend)",
-      "url": "https://wellfound.com/jobs/5153831-forward-deployed-engineer-solutions-engineer-clone",
+      "id": "d62aef956430",
+      "company": "Meltplan",
+      "title": "Founding Content Marketing Manager",
+      "url": "https://job-boards.greenhouse.io/meltplan/jobs/4532140009",
+      "source": "Greenhouse",
+      "location": "Bangalore",
+      "comp": "",
+      "years_required": null,
+      "experience": "junior title, no band stated",
+      "posted": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "is_new": true
+    },
+    {
+      "id": "de624dce8783",
+      "company": "Persius",
+      "title": "Software Engineer",
+      "url": "https://wellfound.com/jobs/309142-software-engineer",
       "source": "Wellfound",
       "location": "Bengaluru",
       "comp": "",
       "years_required": 2,
       "experience": "2 yrs asked",
       "posted": "",
-      "first_seen": "2026-12-02",
+      "first_seen": "2026-12-04",
+      "is_new": true
+    },
+    {
+      "id": "3225072cce23",
+      "company": "Shipthis Inc",
+      "title": "Software Engineer",
+      "url": "https://wellfound.com/jobs/4748564-software-engineer",
+      "source": "Wellfound",
+      "location": "Bengaluru",
+      "comp": "",
+      "years_required": 1,
+      "experience": "1 yr asked",
+      "posted": "",
+      "first_seen": "2026-12-04",
       "is_new": true
     },
     {
@@ -162,8 +190,8 @@
       "source": "Wellfound",
       "location": "Bengaluru",
       "comp": "",
-      "years_required": null,
-      "experience": "junior title, no band stated",
+      "years_required": 2,
+      "experience": "2 yrs asked",
       "posted": "",
       "first_seen": "2026-11-28",
       "is_new": false
