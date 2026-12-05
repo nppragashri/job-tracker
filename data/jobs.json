@@ -1,59 +1,45 @@
 {
-  "generated_at": "2026-12-04T01:21:38+00:00",
-  "generated_date": "2026-12-04",
+  "generated_at": "2026-12-05T08:15:53+00:00",
+  "generated_date": "2026-12-05",
   "counts": {
-    "total": 21,
-    "new_today": 3,
-    "closed_since_last_run": 1,
+    "total": 20,
+    "new_today": 2,
+    "closed_since_last_run": 3,
     "by_source": {
       "Greenhouse": 3,
       "Lever": 3,
       "Ashby": 0,
-      "Wellfound": 15
+      "Wellfound": 14
     }
   },
   "note": "Roles filtered to non-senior, non-internship titles in India or remote. Wellfound entries are best-effort scrapes and may be missing if the run was blocked.",
   "jobs": [
     {
-      "id": "d62aef956430",
-      "company": "Meltplan",
-      "title": "Founding Content Marketing Manager",
-      "url": "https://job-boards.greenhouse.io/meltplan/jobs/4532140009",
-      "source": "Greenhouse",
-      "location": "Bangalore",
-      "comp": "",
-      "years_required": null,
-      "experience": "junior title, no band stated",
-      "posted": "2026-12-03",
-      "first_seen": "2026-12-04",
-      "is_new": true
-    },
-    {
-      "id": "de624dce8783",
-      "company": "Persius",
-      "title": "Software Engineer",
-      "url": "https://wellfound.com/jobs/309142-software-engineer",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 2,
-      "experience": "2 yrs asked",
-      "posted": "",
-      "first_seen": "2026-12-04",
-      "is_new": true
-    },
-    {
-      "id": "3225072cce23",
-      "company": "Shipthis Inc",
-      "title": "Software Engineer",
-      "url": "https://wellfound.com/jobs/4748564-software-engineer",
+      "id": "87c58cbb95e4",
+      "company": "Headout",
+      "title": "Software Engineer in Test",
+      "url": "https://wellfound.com/jobs/5137546-software-engineer-in-test",
       "source": "Wellfound",
       "location": "Bengaluru",
       "comp": "",
       "years_required": 1,
       "experience": "1 yr asked",
       "posted": "",
-      "first_seen": "2026-12-04",
+      "first_seen": "2026-12-05",
+      "is_new": true
+    },
+    {
+      "id": "a74373549aa3",
+      "company": "Rubrik",
+      "title": "Software Engineer - Enterprise Apps",
+      "url": "https://www.rubrik.com/company/careers/departments/job.8405589?gh_jid=8405589",
+      "source": "Greenhouse",
+      "location": "Bangalore ",
+      "comp": "",
+      "years_required": 2,
+      "experience": "2 yrs asked",
+      "posted": "2026-12-03",
+      "first_seen": "2026-12-05",
       "is_new": true
     },
     {
@@ -127,20 +113,6 @@
       "is_new": false
     },
     {
-      "id": "e3af2daa9947",
-      "company": "Indihood",
-      "title": "Software Engineer",
-      "url": "https://wellfound.com/jobs/586827-software-engineer",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 2,
-      "experience": "2 yrs asked",
-      "posted": "",
-      "first_seen": "2026-12-01",
-      "is_new": false
-    },
-    {
       "id": "e5907aa0586f",
       "company": "Karnival",
       "title": "Java Back-End Developer (1 to 3 Years) (SAAS Startup)",
@@ -169,6 +141,20 @@
       "is_new": false
     },
     {
+      "id": "d62aef956430",
+      "company": "Meltplan",
+      "title": "Founding Content Marketing Manager",
+      "url": "https://job-boards.greenhouse.io/meltplan/jobs/4532140009",
+      "source": "Greenhouse",
+      "location": "Bangalore",
+      "comp": "",
+      "years_required": null,
+      "experience": "junior title, no band stated",
+      "posted": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "is_new": false
+    },
+    {
       "id": "bc5e3f05cfa4",
       "company": "Oribah",
       "title": "Backend Engineer – Node.js / TypeScript, AWS (Founding Team)",
@@ -190,8 +176,8 @@
       "source": "Wellfound",
       "location": "Bengaluru",
       "comp": "",
-      "years_required": 2,
-      "experience": "2 yrs asked",
+      "years_required": null,
+      "experience": "junior title, no band stated",
       "posted": "",
       "first_seen": "2026-11-28",
       "is_new": false
@@ -225,17 +211,17 @@
       "is_new": false
     },
     {
-      "id": "9fb3a3f8e662",
-      "company": "Rubrik",
-      "title": "Software Engineer - Cloud Native Protection",
-      "url": "https://www.rubrik.com/company/careers/departments/job.8327940?gh_jid=8327940",
-      "source": "Greenhouse",
-      "location": "Bangalore ",
+      "id": "3225072cce23",
+      "company": "Shipthis Inc",
+      "title": "Software Engineer",
+      "url": "https://wellfound.com/jobs/4748564-software-engineer",
+      "source": "Wellfound",
+      "location": "Bengaluru",
       "comp": "",
-      "years_required": 2,
-      "experience": "2 yrs asked",
-      "posted": "2026-11-11",
-      "first_seen": "2026-11-12",
+      "years_required": 1,
+      "experience": "1 yr asked",
+      "posted": "",
+      "first_seen": "2026-12-04",
       "is_new": false
     },
     {
