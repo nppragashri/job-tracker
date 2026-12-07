@@ -1,45 +1,45 @@
 {
-  "generated_at": "2026-12-06T08:00:01+00:00",
-  "generated_date": "2026-12-06",
+  "generated_at": "2026-12-07T08:47:24+00:00",
+  "generated_date": "2026-12-07",
   "counts": {
-    "total": 21,
+    "total": 20,
     "new_today": 2,
-    "closed_since_last_run": 1,
+    "closed_since_last_run": 3,
     "by_source": {
       "Greenhouse": 3,
       "Lever": 3,
       "Ashby": 0,
-      "Wellfound": 15
+      "Wellfound": 14
     }
   },
   "note": "Roles filtered to non-senior, non-internship titles in India or remote. Wellfound entries are best-effort scrapes and may be missing if the run was blocked.",
   "jobs": [
     {
-      "id": "84395be8a130",
-      "company": "Commenda",
-      "title": "Software Engineer – Product",
-      "url": "https://wellfound.com/jobs/5101345-software-engineer-product",
+      "id": "3225072cce23",
+      "company": "Shipthis Inc",
+      "title": "Software Engineer",
+      "url": "https://wellfound.com/jobs/4748564-software-engineer",
       "source": "Wellfound",
       "location": "Bengaluru",
       "comp": "",
-      "years_required": 2,
-      "experience": "2 yrs asked",
+      "years_required": 1,
+      "experience": "1 yr asked",
       "posted": "",
-      "first_seen": "2026-12-06",
+      "first_seen": "2026-12-07",
       "is_new": true
     },
     {
-      "id": "e3af2daa9947",
-      "company": "Indihood",
-      "title": "Software Engineer",
-      "url": "https://wellfound.com/jobs/586827-software-engineer",
+      "id": "ddfbfa8b6c3e",
+      "company": "Tonbo Imaging Pvt.Ltd",
+      "title": "Software Engineer - Applied Mathematics",
+      "url": "https://wellfound.com/jobs/4632624-software-engineer-applied-mathematics",
       "source": "Wellfound",
       "location": "Bengaluru",
       "comp": "",
       "years_required": 2,
       "experience": "2 yrs asked",
       "posted": "",
-      "first_seen": "2026-12-06",
+      "first_seen": "2026-12-07",
       "is_new": true
     },
     {
@@ -110,20 +110,6 @@
       "experience": "2 yrs asked",
       "posted": "",
       "first_seen": "2026-10-04",
-      "is_new": false
-    },
-    {
-      "id": "87c58cbb95e4",
-      "company": "Headout",
-      "title": "Software Engineer in Test",
-      "url": "https://wellfound.com/jobs/5137546-software-engineer-in-test",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 1,
-      "experience": "1 yr asked",
-      "posted": "",
-      "first_seen": "2026-12-05",
       "is_new": false
     },
     {
