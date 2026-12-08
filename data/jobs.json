@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-07T08:47:24+00:00",
-  "generated_date": "2026-12-07",
+  "generated_at": "2026-12-08T11:09:15+00:00",
+  "generated_date": "2026-12-08",
   "counts": {
     "total": 20,
     "new_today": 2,
-    "closed_since_last_run": 3,
+    "closed_since_last_run": 2,
     "by_source": {
       "Greenhouse": 3,
       "Lever": 3,
@@ -15,31 +15,31 @@
   "note": "Roles filtered to non-senior, non-internship titles in India or remote. Wellfound entries are best-effort scrapes and may be missing if the run was blocked.",
   "jobs": [
     {
-      "id": "3225072cce23",
-      "company": "Shipthis Inc",
-      "title": "Software Engineer",
-      "url": "https://wellfound.com/jobs/4748564-software-engineer",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 1,
-      "experience": "1 yr asked",
-      "posted": "",
-      "first_seen": "2026-12-07",
-      "is_new": true
-    },
-    {
-      "id": "ddfbfa8b6c3e",
-      "company": "Tonbo Imaging Pvt.Ltd",
-      "title": "Software Engineer - Applied Mathematics",
-      "url": "https://wellfound.com/jobs/4632624-software-engineer-applied-mathematics",
+      "id": "516c7cfdcb88",
+      "company": "Simplismart",
+      "title": "Backend Engineer",
+      "url": "https://wellfound.com/jobs/3679585-2-backend-engineer",
       "source": "Wellfound",
       "location": "Bengaluru",
       "comp": "",
       "years_required": 2,
       "experience": "2 yrs asked",
       "posted": "",
-      "first_seen": "2026-12-07",
+      "first_seen": "2026-12-08",
+      "is_new": true
+    },
+    {
+      "id": "81960ba553eb",
+      "company": "The Alter Office",
+      "title": "Backend Engineer",
+      "url": "https://wellfound.com/jobs/4897513-backend-engineer",
+      "source": "Wellfound",
+      "location": "Bengaluru",
+      "comp": "",
+      "years_required": 1,
+      "experience": "1 yr asked",
+      "posted": "",
+      "first_seen": "2026-12-08",
       "is_new": true
     },
     {
@@ -176,8 +176,8 @@
       "source": "Wellfound",
       "location": "Bengaluru",
       "comp": "",
-      "years_required": null,
-      "experience": "junior title, no band stated",
+      "years_required": 2,
+      "experience": "2 yrs asked",
       "posted": "",
       "first_seen": "2026-11-28",
       "is_new": false
