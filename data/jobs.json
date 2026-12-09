@@ -1,45 +1,31 @@
 {
-  "generated_at": "2026-12-08T11:09:15+00:00",
-  "generated_date": "2026-12-08",
+  "generated_at": "2026-12-09T11:52:18+00:00",
+  "generated_date": "2026-12-09",
   "counts": {
-    "total": 20,
-    "new_today": 2,
-    "closed_since_last_run": 2,
+    "total": 21,
+    "new_today": 1,
+    "closed_since_last_run": 0,
     "by_source": {
       "Greenhouse": 3,
       "Lever": 3,
       "Ashby": 0,
-      "Wellfound": 14
+      "Wellfound": 15
     }
   },
   "note": "Roles filtered to non-senior, non-internship titles in India or remote. Wellfound entries are best-effort scrapes and may be missing if the run was blocked.",
   "jobs": [
     {
-      "id": "516c7cfdcb88",
-      "company": "Simplismart",
-      "title": "Backend Engineer",
-      "url": "https://wellfound.com/jobs/3679585-2-backend-engineer",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 2,
-      "experience": "2 yrs asked",
-      "posted": "",
-      "first_seen": "2026-12-08",
-      "is_new": true
-    },
-    {
-      "id": "81960ba553eb",
-      "company": "The Alter Office",
-      "title": "Backend Engineer",
-      "url": "https://wellfound.com/jobs/4897513-backend-engineer",
+      "id": "0989417dfbce",
+      "company": "evaluLabs",
+      "title": "Founding Backend Engineer",
+      "url": "https://wellfound.com/jobs/5245403-founding-backend-engineer",
       "source": "Wellfound",
       "location": "Bengaluru",
       "comp": "",
       "years_required": 1,
       "experience": "1 yr asked",
       "posted": "",
-      "first_seen": "2026-12-08",
+      "first_seen": "2026-12-09",
       "is_new": true
     },
     {
@@ -239,6 +225,20 @@
       "is_new": false
     },
     {
+      "id": "516c7cfdcb88",
+      "company": "Simplismart",
+      "title": "Backend Engineer",
+      "url": "https://wellfound.com/jobs/3679585-2-backend-engineer",
+      "source": "Wellfound",
+      "location": "Bengaluru",
+      "comp": "",
+      "years_required": 2,
+      "experience": "2 yrs asked",
+      "posted": "",
+      "first_seen": "2026-12-08",
+      "is_new": false
+    },
+    {
       "id": "a3f64aa1f8c2",
       "company": "Stable Money",
       "title": "AI Product Builder",
@@ -250,6 +250,20 @@
       "experience": "2 yrs asked",
       "posted": "2026-10-27",
       "first_seen": "2026-10-28",
+      "is_new": false
+    },
+    {
+      "id": "81960ba553eb",
+      "company": "The Alter Office",
+      "title": "Backend Engineer",
+      "url": "https://wellfound.com/jobs/4897513-backend-engineer",
+      "source": "Wellfound",
+      "location": "Bengaluru",
+      "comp": "",
+      "years_required": 1,
+      "experience": "1 yr asked",
+      "posted": "",
+      "first_seen": "2026-12-08",
       "is_new": false
     },
     {
