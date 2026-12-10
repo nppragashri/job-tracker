@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-09T11:52:18+00:00",
-  "generated_date": "2026-12-09",
+  "generated_at": "2026-12-10T14:45:19+00:00",
+  "generated_date": "2026-12-10",
   "counts": {
     "total": 21,
     "new_today": 1,
-    "closed_since_last_run": 0,
+    "closed_since_last_run": 1,
     "by_source": {
       "Greenhouse": 3,
       "Lever": 3,
@@ -15,17 +15,17 @@
   "note": "Roles filtered to non-senior, non-internship titles in India or remote. Wellfound entries are best-effort scrapes and may be missing if the run was blocked.",
   "jobs": [
     {
-      "id": "0989417dfbce",
-      "company": "evaluLabs",
-      "title": "Founding Backend Engineer",
-      "url": "https://wellfound.com/jobs/5245403-founding-backend-engineer",
+      "id": "db59bd30b7f7",
+      "company": "AveFold",
+      "title": "Software Engineer",
+      "url": "https://wellfound.com/jobs/5243205-software-engineer",
       "source": "Wellfound",
       "location": "Bengaluru",
       "comp": "",
-      "years_required": 1,
-      "experience": "1 yr asked",
+      "years_required": 2,
+      "experience": "2 yrs asked",
       "posted": "",
-      "first_seen": "2026-12-09",
+      "first_seen": "2026-12-10",
       "is_new": true
     },
     {
@@ -162,8 +162,8 @@
       "source": "Wellfound",
       "location": "Bengaluru",
       "comp": "",
-      "years_required": 2,
-      "experience": "2 yrs asked",
+      "years_required": null,
+      "experience": "junior title, no band stated",
       "posted": "",
       "first_seen": "2026-11-28",
       "is_new": false
@@ -253,20 +253,6 @@
       "is_new": false
     },
     {
-      "id": "81960ba553eb",
-      "company": "The Alter Office",
-      "title": "Backend Engineer",
-      "url": "https://wellfound.com/jobs/4897513-backend-engineer",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 1,
-      "experience": "1 yr asked",
-      "posted": "",
-      "first_seen": "2026-12-08",
-      "is_new": false
-    },
-    {
       "id": "a903c2d57ead",
       "company": "Tracxn",
       "title": "Backend Developer",
@@ -306,6 +292,20 @@
       "experience": "1 yr asked",
       "posted": "2026-08-17",
       "first_seen": "2026-08-18",
+      "is_new": false
+    },
+    {
+      "id": "0989417dfbce",
+      "company": "evaluLabs",
+      "title": "Founding Backend Engineer",
+      "url": "https://wellfound.com/jobs/5245403-founding-backend-engineer",
+      "source": "Wellfound",
+      "location": "Bengaluru",
+      "comp": "",
+      "years_required": 1,
+      "experience": "1 yr asked",
+      "posted": "",
+      "first_seen": "2026-12-09",
       "is_new": false
     }
   ]
