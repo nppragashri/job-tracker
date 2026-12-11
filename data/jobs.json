@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T14:45:19+00:00",
-  "generated_date": "2026-12-10",
+  "generated_at": "2026-12-11T15:35:44+00:00",
+  "generated_date": "2026-12-11",
   "counts": {
     "total": 21,
     "new_today": 1,
@@ -15,17 +15,17 @@
   "note": "Roles filtered to non-senior, non-internship titles in India or remote. Wellfound entries are best-effort scrapes and may be missing if the run was blocked.",
   "jobs": [
     {
-      "id": "db59bd30b7f7",
-      "company": "AveFold",
-      "title": "Software Engineer",
-      "url": "https://wellfound.com/jobs/5243205-software-engineer",
+      "id": "e55ad876e0c2",
+      "company": "StackBOX",
+      "title": "Backend Developer (Node.js, Postgres)",
+      "url": "https://wellfound.com/jobs/660656-backend-developer-node-js-postgres",
       "source": "Wellfound",
       "location": "Bengaluru",
       "comp": "",
       "years_required": 2,
       "experience": "2 yrs asked",
       "posted": "",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "is_new": true
     },
     {
@@ -162,8 +162,8 @@
       "source": "Wellfound",
       "location": "Bengaluru",
       "comp": "",
-      "years_required": null,
-      "experience": "junior title, no band stated",
+      "years_required": 2,
+      "experience": "2 yrs asked",
       "posted": "",
       "first_seen": "2026-11-28",
       "is_new": false
