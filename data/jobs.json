@@ -1,75 +1,19 @@
 {
-  "generated_at": "2026-12-12T15:00:20+00:00",
-  "generated_date": "2026-12-12",
+  "generated_at": "2026-12-13T13:45:03+00:00",
+  "generated_date": "2026-12-13",
   "counts": {
-    "total": 25,
-    "new_today": 4,
-    "closed_since_last_run": 0,
+    "total": 21,
+    "new_today": 0,
+    "closed_since_last_run": 4,
     "by_source": {
       "Greenhouse": 3,
       "Lever": 3,
       "Ashby": 0,
-      "Wellfound": 19
+      "Wellfound": 15
     }
   },
   "note": "Roles filtered to non-senior, non-internship titles in India or remote. Wellfound entries are best-effort scrapes and may be missing if the run was blocked.",
   "jobs": [
-    {
-      "id": "8b121cca69fa",
-      "company": "Hiresense.ai",
-      "title": "Agentic AI Backend Engineer",
-      "url": "https://wellfound.com/jobs/5137627-agentic-ai-backend-engineer",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 2,
-      "experience": "2 yrs asked",
-      "posted": "",
-      "first_seen": "2026-12-12",
-      "is_new": true
-    },
-    {
-      "id": "ddfbfa8b6c3e",
-      "company": "Tonbo Imaging Pvt.Ltd",
-      "title": "Software Engineer - Applied Mathematics",
-      "url": "https://wellfound.com/jobs/4632624-software-engineer-applied-mathematics",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 2,
-      "experience": "2 yrs asked",
-      "posted": "",
-      "first_seen": "2026-12-12",
-      "is_new": true
-    },
-    {
-      "id": "8d7972ccdec7",
-      "company": "Tonbo Imaging Pvt.Ltd",
-      "title": "System Software Engineer",
-      "url": "https://wellfound.com/jobs/4632634-system-software-engineer",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 2,
-      "experience": "2 yrs asked",
-      "posted": "",
-      "first_seen": "2026-12-12",
-      "is_new": true
-    },
-    {
-      "id": "7de1a1a820b2",
-      "company": "cardboard.ai",
-      "title": "Backend Engineer",
-      "url": "https://wellfound.com/jobs/4787199-backend-engineer",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 2,
-      "experience": "2 yrs asked",
-      "posted": "",
-      "first_seen": "2026-12-12",
-      "is_new": true
-    },
     {
       "id": "08317908cf47",
       "company": "Ariveguru Technology Solutions",
@@ -204,8 +148,8 @@
       "source": "Wellfound",
       "location": "Bengaluru",
       "comp": "",
-      "years_required": 2,
-      "experience": "2 yrs asked",
+      "years_required": null,
+      "experience": "junior title, no band stated",
       "posted": "",
       "first_seen": "2026-11-28",
       "is_new": false
@@ -295,20 +239,6 @@
       "is_new": false
     },
     {
-      "id": "e55ad876e0c2",
-      "company": "StackBOX",
-      "title": "Backend Developer (Node.js, Postgres)",
-      "url": "https://wellfound.com/jobs/660656-backend-developer-node-js-postgres",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 2,
-      "experience": "2 yrs asked",
-      "posted": "",
-      "first_seen": "2026-12-11",
-      "is_new": false
-    },
-    {
       "id": "a903c2d57ead",
       "company": "Tracxn",
       "title": "Backend Developer",
@@ -348,6 +278,20 @@
       "experience": "1 yr asked",
       "posted": "2026-08-17",
       "first_seen": "2026-08-18",
+      "is_new": false
+    },
+    {
+      "id": "7de1a1a820b2",
+      "company": "cardboard.ai",
+      "title": "Backend Engineer",
+      "url": "https://wellfound.com/jobs/4787199-backend-engineer",
+      "source": "Wellfound",
+      "location": "Bengaluru",
+      "comp": "",
+      "years_required": 2,
+      "experience": "2 yrs asked",
+      "posted": "",
+      "first_seen": "2026-12-12",
       "is_new": false
     },
     {
