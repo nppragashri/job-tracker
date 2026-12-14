@@ -1,19 +1,61 @@
 {
-  "generated_at": "2026-12-13T13:45:03+00:00",
-  "generated_date": "2026-12-13",
+  "generated_at": "2026-12-14T14:44:00+00:00",
+  "generated_date": "2026-12-14",
   "counts": {
-    "total": 21,
-    "new_today": 0,
-    "closed_since_last_run": 4,
+    "total": 22,
+    "new_today": 3,
+    "closed_since_last_run": 2,
     "by_source": {
       "Greenhouse": 3,
       "Lever": 3,
       "Ashby": 0,
-      "Wellfound": 15
+      "Wellfound": 16
     }
   },
   "note": "Roles filtered to non-senior, non-internship titles in India or remote. Wellfound entries are best-effort scrapes and may be missing if the run was blocked.",
   "jobs": [
+    {
+      "id": "335b55eac900",
+      "company": "Actioneer",
+      "title": "Software Engineer",
+      "url": "https://wellfound.com/jobs/4878930-software-engineer",
+      "source": "Wellfound",
+      "location": "Bengaluru",
+      "comp": "",
+      "years_required": 2,
+      "experience": "2 yrs asked",
+      "posted": "",
+      "first_seen": "2026-12-14",
+      "is_new": true
+    },
+    {
+      "id": "db59bd30b7f7",
+      "company": "AveFold",
+      "title": "Software Engineer",
+      "url": "https://wellfound.com/jobs/5243205-software-engineer",
+      "source": "Wellfound",
+      "location": "Bengaluru",
+      "comp": "",
+      "years_required": 2,
+      "experience": "2 yrs asked",
+      "posted": "",
+      "first_seen": "2026-12-14",
+      "is_new": true
+    },
+    {
+      "id": "ddfbfa8b6c3e",
+      "company": "Tonbo Imaging Pvt.Ltd",
+      "title": "Software Engineer - Applied Mathematics",
+      "url": "https://wellfound.com/jobs/4632624-software-engineer-applied-mathematics",
+      "source": "Wellfound",
+      "location": "Bengaluru",
+      "comp": "",
+      "years_required": 2,
+      "experience": "2 yrs asked",
+      "posted": "",
+      "first_seen": "2026-12-14",
+      "is_new": true
+    },
     {
       "id": "08317908cf47",
       "company": "Ariveguru Technology Solutions",
@@ -278,34 +320,6 @@
       "experience": "1 yr asked",
       "posted": "2026-08-17",
       "first_seen": "2026-08-18",
-      "is_new": false
-    },
-    {
-      "id": "7de1a1a820b2",
-      "company": "cardboard.ai",
-      "title": "Backend Engineer",
-      "url": "https://wellfound.com/jobs/4787199-backend-engineer",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 2,
-      "experience": "2 yrs asked",
-      "posted": "",
-      "first_seen": "2026-12-12",
-      "is_new": false
-    },
-    {
-      "id": "0989417dfbce",
-      "company": "evaluLabs",
-      "title": "Founding Backend Engineer",
-      "url": "https://wellfound.com/jobs/5245403-founding-backend-engineer",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 1,
-      "experience": "1 yr asked",
-      "posted": "",
-      "first_seen": "2026-12-09",
       "is_new": false
     }
   ]
