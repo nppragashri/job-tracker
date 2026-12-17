@@ -1,103 +1,19 @@
 {
-  "generated_at": "2026-12-16T11:53:04+00:00",
-  "generated_date": "2026-12-16",
+  "generated_at": "2026-12-17T06:24:13+00:00",
+  "generated_date": "2026-12-17",
   "counts": {
-    "total": 24,
-    "new_today": 3,
-    "closed_since_last_run": 0,
+    "total": 20,
+    "new_today": 0,
+    "closed_since_last_run": 4,
     "by_source": {
       "Greenhouse": 4,
       "Lever": 3,
       "Ashby": 0,
-      "Wellfound": 17
+      "Wellfound": 13
     }
   },
   "note": "Roles filtered to non-senior, non-internship titles in India or remote. Wellfound entries are best-effort scrapes and may be missing if the run was blocked.",
   "jobs": [
-    {
-      "id": "845cdd60598f",
-      "company": "Glean",
-      "title": "Software Engineer - Support Tools ",
-      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4536272005",
-      "source": "Greenhouse",
-      "location": "Bangalore, India",
-      "comp": "",
-      "years_required": 1,
-      "experience": "1 yr asked",
-      "posted": "2025-03-04",
-      "first_seen": "2026-12-16",
-      "is_new": true
-    },
-    {
-      "id": "87c58cbb95e4",
-      "company": "Headout",
-      "title": "Software Engineer in Test",
-      "url": "https://wellfound.com/jobs/5137546-software-engineer-in-test",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 1,
-      "experience": "1 yr asked",
-      "posted": "",
-      "first_seen": "2026-12-16",
-      "is_new": true
-    },
-    {
-      "id": "e55ad876e0c2",
-      "company": "StackBOX",
-      "title": "Backend Developer (Node.js, Postgres)",
-      "url": "https://wellfound.com/jobs/660656-backend-developer-node-js-postgres",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 2,
-      "experience": "2 yrs asked",
-      "posted": "",
-      "first_seen": "2026-12-16",
-      "is_new": true
-    },
-    {
-      "id": "335b55eac900",
-      "company": "Actioneer",
-      "title": "Software Engineer",
-      "url": "https://wellfound.com/jobs/4878930-software-engineer",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 2,
-      "experience": "2 yrs asked",
-      "posted": "",
-      "first_seen": "2026-12-14",
-      "is_new": false
-    },
-    {
-      "id": "08317908cf47",
-      "company": "Ariveguru Technology Solutions",
-      "title": "BACKEND DEVELOPER ( NodeJS,  Python, Postgres and AWS )",
-      "url": "https://wellfound.com/jobs/4670277-backend-developer-nodejs-python-postgres-and-aws",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 2,
-      "experience": "2 yrs asked",
-      "posted": "",
-      "first_seen": "2026-12-01",
-      "is_new": false
-    },
-    {
-      "id": "db59bd30b7f7",
-      "company": "AveFold",
-      "title": "Software Engineer",
-      "url": "https://wellfound.com/jobs/5243205-software-engineer",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 2,
-      "experience": "2 yrs asked",
-      "posted": "",
-      "first_seen": "2026-12-14",
-      "is_new": false
-    },
     {
       "id": "510398b0600f",
       "company": "DisruptZero3",
@@ -152,6 +68,20 @@
       "experience": "2 yrs asked",
       "posted": "",
       "first_seen": "2026-10-04",
+      "is_new": false
+    },
+    {
+      "id": "845cdd60598f",
+      "company": "Glean",
+      "title": "Software Engineer - Support Tools ",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4536272005",
+      "source": "Greenhouse",
+      "location": "Bangalore, India",
+      "comp": "",
+      "years_required": 1,
+      "experience": "1 yr asked",
+      "posted": "2025-03-04",
+      "first_seen": "2026-12-16",
       "is_new": false
     },
     {
@@ -218,8 +148,8 @@
       "source": "Wellfound",
       "location": "Bengaluru",
       "comp": "",
-      "years_required": null,
-      "experience": "junior title, no band stated",
+      "years_required": 2,
+      "experience": "2 yrs asked",
       "posted": "",
       "first_seen": "2026-11-28",
       "is_new": false
@@ -306,6 +236,20 @@
       "experience": "2 yrs asked",
       "posted": "2026-10-27",
       "first_seen": "2026-10-28",
+      "is_new": false
+    },
+    {
+      "id": "e55ad876e0c2",
+      "company": "StackBOX",
+      "title": "Backend Developer (Node.js, Postgres)",
+      "url": "https://wellfound.com/jobs/660656-backend-developer-node-js-postgres",
+      "source": "Wellfound",
+      "location": "Bengaluru",
+      "comp": "",
+      "years_required": 2,
+      "experience": "2 yrs asked",
+      "posted": "",
+      "first_seen": "2026-12-16",
       "is_new": false
     },
     {
