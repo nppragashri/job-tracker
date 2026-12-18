@@ -1,19 +1,33 @@
 {
-  "generated_at": "2026-12-17T06:24:13+00:00",
-  "generated_date": "2026-12-17",
+  "generated_at": "2026-12-18T05:47:01+00:00",
+  "generated_date": "2026-12-18",
   "counts": {
-    "total": 20,
-    "new_today": 0,
-    "closed_since_last_run": 4,
+    "total": 21,
+    "new_today": 1,
+    "closed_since_last_run": 0,
     "by_source": {
       "Greenhouse": 4,
       "Lever": 3,
       "Ashby": 0,
-      "Wellfound": 13
+      "Wellfound": 14
     }
   },
   "note": "Roles filtered to non-senior, non-internship titles in India or remote. Wellfound entries are best-effort scrapes and may be missing if the run was blocked.",
   "jobs": [
+    {
+      "id": "08317908cf47",
+      "company": "Ariveguru Technology Solutions",
+      "title": "BACKEND DEVELOPER ( NodeJS,  Python, Postgres and AWS )",
+      "url": "https://wellfound.com/jobs/4670277-backend-developer-nodejs-python-postgres-and-aws",
+      "source": "Wellfound",
+      "location": "Bengaluru",
+      "comp": "",
+      "years_required": 2,
+      "experience": "2 yrs asked",
+      "posted": "",
+      "first_seen": "2026-12-18",
+      "is_new": true
+    },
     {
       "id": "510398b0600f",
       "company": "DisruptZero3",
