@@ -1,19 +1,47 @@
 {
-  "generated_at": "2026-12-18T05:47:01+00:00",
-  "generated_date": "2026-12-18",
+  "generated_at": "2026-12-19T05:37:08+00:00",
+  "generated_date": "2026-12-19",
   "counts": {
-    "total": 21,
-    "new_today": 1,
-    "closed_since_last_run": 0,
+    "total": 22,
+    "new_today": 2,
+    "closed_since_last_run": 1,
     "by_source": {
       "Greenhouse": 4,
       "Lever": 3,
       "Ashby": 0,
-      "Wellfound": 14
+      "Wellfound": 15
     }
   },
   "note": "Roles filtered to non-senior, non-internship titles in India or remote. Wellfound entries are best-effort scrapes and may be missing if the run was blocked.",
   "jobs": [
+    {
+      "id": "335b55eac900",
+      "company": "Actioneer",
+      "title": "Software Engineer",
+      "url": "https://wellfound.com/jobs/4878930-software-engineer",
+      "source": "Wellfound",
+      "location": "Bengaluru",
+      "comp": "",
+      "years_required": 2,
+      "experience": "2 yrs asked",
+      "posted": "",
+      "first_seen": "2026-12-19",
+      "is_new": true
+    },
+    {
+      "id": "a5ba573ce153",
+      "company": "Swift",
+      "title": "Backend Developer  (Java/MongoDB/K8s/Google Cloud)",
+      "url": "https://wellfound.com/jobs/518795-backend-developer-java-mongodb-k8s-google-cloud",
+      "source": "Wellfound",
+      "location": "Bengaluru",
+      "comp": "",
+      "years_required": 2,
+      "experience": "2 yrs asked",
+      "posted": "",
+      "first_seen": "2026-12-19",
+      "is_new": true
+    },
     {
       "id": "08317908cf47",
       "company": "Ariveguru Technology Solutions",
@@ -26,7 +54,7 @@
       "experience": "2 yrs asked",
       "posted": "",
       "first_seen": "2026-12-18",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "510398b0600f",
@@ -264,20 +292,6 @@
       "experience": "2 yrs asked",
       "posted": "",
       "first_seen": "2026-12-16",
-      "is_new": false
-    },
-    {
-      "id": "a903c2d57ead",
-      "company": "Tracxn",
-      "title": "Backend Developer",
-      "url": "https://wellfound.com/jobs/4632678-backend-developer",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 2,
-      "experience": "2 yrs asked",
-      "posted": "",
-      "first_seen": "2026-12-01",
       "is_new": false
     },
     {
