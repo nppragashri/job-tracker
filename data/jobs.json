@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-21T06:04:18+00:00",
-  "generated_date": "2026-12-21",
+  "generated_at": "2026-12-22T06:57:00+00:00",
+  "generated_date": "2026-12-22",
   "counts": {
     "total": 21,
-    "new_today": 2,
-    "closed_since_last_run": 3,
+    "new_today": 0,
+    "closed_since_last_run": 0,
     "by_source": {
       "Greenhouse": 4,
       "Lever": 3,
@@ -14,34 +14,6 @@
   },
   "note": "Roles filtered to non-senior, non-internship titles in India or remote. Wellfound entries are best-effort scrapes and may be missing if the run was blocked.",
   "jobs": [
-    {
-      "id": "4d4e2cbe672a",
-      "company": "SuperApp",
-      "title": "Software Engineer, Backend (Early Careers)",
-      "url": "https://wellfound.com/jobs/5376610-software-engineer-backend-early-careers",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 1,
-      "experience": "1 yr asked",
-      "posted": "",
-      "first_seen": "2026-12-21",
-      "is_new": true
-    },
-    {
-      "id": "e14ddf251cee",
-      "company": "SuperApp",
-      "title": "Software Engineer, Backend Core Services (Mid Level)",
-      "url": "https://wellfound.com/jobs/5376608-software-engineer-backend-core-services-mid-level",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 2,
-      "experience": "2 yrs asked",
-      "posted": "",
-      "first_seen": "2026-12-21",
-      "is_new": true
-    },
     {
       "id": "08317908cf47",
       "company": "Ariveguru Technology Solutions",
@@ -278,6 +250,34 @@
       "experience": "2 yrs asked",
       "posted": "2026-10-27",
       "first_seen": "2026-10-28",
+      "is_new": false
+    },
+    {
+      "id": "4d4e2cbe672a",
+      "company": "SuperApp",
+      "title": "Software Engineer, Backend (Early Careers)",
+      "url": "https://wellfound.com/jobs/5376610-software-engineer-backend-early-careers",
+      "source": "Wellfound",
+      "location": "Bengaluru",
+      "comp": "",
+      "years_required": 1,
+      "experience": "1 yr asked",
+      "posted": "",
+      "first_seen": "2026-12-21",
+      "is_new": false
+    },
+    {
+      "id": "e14ddf251cee",
+      "company": "SuperApp",
+      "title": "Software Engineer, Backend Core Services (Mid Level)",
+      "url": "https://wellfound.com/jobs/5376608-software-engineer-backend-core-services-mid-level",
+      "source": "Wellfound",
+      "location": "Bengaluru",
+      "comp": "",
+      "years_required": 2,
+      "experience": "2 yrs asked",
+      "posted": "",
+      "first_seen": "2026-12-21",
       "is_new": false
     },
     {
