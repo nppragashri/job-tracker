@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T06:25:09+00:00",
-  "generated_date": "2026-12-23",
+  "generated_at": "2026-12-24T06:34:44+00:00",
+  "generated_date": "2026-12-24",
   "counts": {
     "total": 24,
-    "new_today": 3,
+    "new_today": 0,
     "closed_since_last_run": 0,
     "by_source": {
       "Greenhouse": 4,
@@ -26,35 +26,7 @@
       "experience": "2 yrs asked",
       "posted": "",
       "first_seen": "2026-12-23",
-      "is_new": true
-    },
-    {
-      "id": "c491b4226e8b",
-      "company": "IncSkill",
-      "title": "Python Backend Heavy + DevOps Engineer",
-      "url": "https://wellfound.com/jobs/5383754-python-backend-heavy-devops-engineer",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 2,
-      "experience": "2 yrs asked",
-      "posted": "",
-      "first_seen": "2026-12-23",
-      "is_new": true
-    },
-    {
-      "id": "e55ad876e0c2",
-      "company": "StackBOX",
-      "title": "Backend Developer (Node.js, Postgres)",
-      "url": "https://wellfound.com/jobs/660656-backend-developer-node-js-postgres",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 2,
-      "experience": "2 yrs asked",
-      "posted": "",
-      "first_seen": "2026-12-23",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "08317908cf47",
@@ -138,6 +110,20 @@
       "experience": "1 yr asked",
       "posted": "2025-03-04",
       "first_seen": "2026-12-16",
+      "is_new": false
+    },
+    {
+      "id": "c491b4226e8b",
+      "company": "IncSkill",
+      "title": "Python Backend Heavy + DevOps Engineer",
+      "url": "https://wellfound.com/jobs/5383754-python-backend-heavy-devops-engineer",
+      "source": "Wellfound",
+      "location": "Bengaluru",
+      "comp": "",
+      "years_required": 2,
+      "experience": "2 yrs asked",
+      "posted": "",
+      "first_seen": "2026-12-23",
       "is_new": false
     },
     {
@@ -292,6 +278,20 @@
       "experience": "2 yrs asked",
       "posted": "2026-10-27",
       "first_seen": "2026-10-28",
+      "is_new": false
+    },
+    {
+      "id": "e55ad876e0c2",
+      "company": "StackBOX",
+      "title": "Backend Developer (Node.js, Postgres)",
+      "url": "https://wellfound.com/jobs/660656-backend-developer-node-js-postgres",
+      "source": "Wellfound",
+      "location": "Bengaluru",
+      "comp": "",
+      "years_required": 2,
+      "experience": "2 yrs asked",
+      "posted": "",
+      "first_seen": "2026-12-23",
       "is_new": false
     },
     {
