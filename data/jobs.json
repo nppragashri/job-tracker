@@ -1,59 +1,59 @@
 {
-  "generated_at": "2026-12-26T06:28:57+00:00",
-  "generated_date": "2026-12-26",
+  "generated_at": "2026-12-27T06:19:29+00:00",
+  "generated_date": "2026-12-27",
   "counts": {
-    "total": 28,
+    "total": 31,
     "new_today": 3,
-    "closed_since_last_run": 2,
+    "closed_since_last_run": 0,
     "by_source": {
       "Greenhouse": 4,
       "Lever": 3,
       "Ashby": 0,
-      "Wellfound": 21
+      "Wellfound": 24
     }
   },
   "note": "Roles filtered to non-senior, non-internship titles in India or remote. Wellfound entries are best-effort scrapes and may be missing if the run was blocked.",
   "jobs": [
     {
-      "id": "84395be8a130",
-      "company": "Commenda",
-      "title": "Software Engineer – Product",
-      "url": "https://wellfound.com/jobs/5101345-software-engineer-product",
+      "id": "8b121cca69fa",
+      "company": "Hiresense.ai",
+      "title": "Agentic AI Backend Engineer",
+      "url": "https://wellfound.com/jobs/5137627-agentic-ai-backend-engineer",
       "source": "Wellfound",
       "location": "Bengaluru",
       "comp": "",
       "years_required": 2,
       "experience": "2 yrs asked",
       "posted": "",
-      "first_seen": "2026-12-26",
+      "first_seen": "2026-12-27",
       "is_new": true
     },
     {
-      "id": "4d4e2cbe672a",
-      "company": "SuperApp",
-      "title": "Software Engineer, Backend (Early Careers)",
-      "url": "https://wellfound.com/jobs/5376610-software-engineer-backend-early-careers",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 1,
-      "experience": "1 yr asked",
-      "posted": "",
-      "first_seen": "2026-12-26",
-      "is_new": true
-    },
-    {
-      "id": "e14ddf251cee",
-      "company": "SuperApp",
-      "title": "Software Engineer, Backend Core Services (Mid Level)",
-      "url": "https://wellfound.com/jobs/5376608-software-engineer-backend-core-services-mid-level",
+      "id": "7c4d949a55b2",
+      "company": "ReLearn Labs",
+      "title": "Software Engineer, AI/ML",
+      "url": "https://wellfound.com/jobs/5300430-software-engineer-ai-ml",
       "source": "Wellfound",
       "location": "Bengaluru",
       "comp": "",
       "years_required": 2,
       "experience": "2 yrs asked",
       "posted": "",
-      "first_seen": "2026-12-26",
+      "first_seen": "2026-12-27",
+      "is_new": true
+    },
+    {
+      "id": "ddfbfa8b6c3e",
+      "company": "Tonbo Imaging Pvt.Ltd",
+      "title": "Software Engineer - Applied Mathematics",
+      "url": "https://wellfound.com/jobs/4632624-software-engineer-applied-mathematics",
+      "source": "Wellfound",
+      "location": "Bengaluru",
+      "comp": "",
+      "years_required": 2,
+      "experience": "2 yrs asked",
+      "posted": "",
+      "first_seen": "2026-12-27",
       "is_new": true
     },
     {
@@ -82,6 +82,20 @@
       "experience": "2 yrs asked",
       "posted": "",
       "first_seen": "2026-12-18",
+      "is_new": false
+    },
+    {
+      "id": "84395be8a130",
+      "company": "Commenda",
+      "title": "Software Engineer – Product",
+      "url": "https://wellfound.com/jobs/5101345-software-engineer-product",
+      "source": "Wellfound",
+      "location": "Bengaluru",
+      "comp": "",
+      "years_required": 2,
+      "experience": "2 yrs asked",
+      "posted": "",
+      "first_seen": "2026-12-26",
       "is_new": false
     },
     {
@@ -232,8 +246,8 @@
       "source": "Wellfound",
       "location": "Bengaluru",
       "comp": "",
-      "years_required": null,
-      "experience": "junior title, no band stated",
+      "years_required": 2,
+      "experience": "2 yrs asked",
       "posted": "",
       "first_seen": "2026-11-28",
       "is_new": false
@@ -334,6 +348,34 @@
       "experience": "2 yrs asked",
       "posted": "",
       "first_seen": "2026-12-23",
+      "is_new": false
+    },
+    {
+      "id": "4d4e2cbe672a",
+      "company": "SuperApp",
+      "title": "Software Engineer, Backend (Early Careers)",
+      "url": "https://wellfound.com/jobs/5376610-software-engineer-backend-early-careers",
+      "source": "Wellfound",
+      "location": "Bengaluru",
+      "comp": "",
+      "years_required": 1,
+      "experience": "1 yr asked",
+      "posted": "",
+      "first_seen": "2026-12-26",
+      "is_new": false
+    },
+    {
+      "id": "e14ddf251cee",
+      "company": "SuperApp",
+      "title": "Software Engineer, Backend Core Services (Mid Level)",
+      "url": "https://wellfound.com/jobs/5376608-software-engineer-backend-core-services-mid-level",
+      "source": "Wellfound",
+      "location": "Bengaluru",
+      "comp": "",
+      "years_required": 2,
+      "experience": "2 yrs asked",
+      "posted": "",
+      "first_seen": "2026-12-26",
       "is_new": false
     },
     {
