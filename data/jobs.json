@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-28T07:14:00+00:00",
-  "generated_date": "2026-12-28",
+  "generated_at": "2026-12-29T07:34:06+00:00",
+  "generated_date": "2026-12-29",
   "counts": {
     "total": 28,
-    "new_today": 1,
+    "new_today": 4,
     "closed_since_last_run": 4,
     "by_source": {
       "Greenhouse": 4,
@@ -15,17 +15,59 @@
   "note": "Roles filtered to non-senior, non-internship titles in India or remote. Wellfound entries are best-effort scrapes and may be missing if the run was blocked.",
   "jobs": [
     {
-      "id": "2c52c1e00c58",
-      "company": "C3 AI",
-      "title": "Software Engineer - Customer support",
-      "url": "https://wellfound.com/jobs/4644269-software-engineer-customer-support",
+      "id": "84395be8a130",
+      "company": "Commenda",
+      "title": "Software Engineer – Product",
+      "url": "https://wellfound.com/jobs/5101345-software-engineer-product",
       "source": "Wellfound",
       "location": "Bengaluru",
       "comp": "",
       "years_required": 2,
       "experience": "2 yrs asked",
       "posted": "",
-      "first_seen": "2026-12-28",
+      "first_seen": "2026-12-29",
+      "is_new": true
+    },
+    {
+      "id": "8f285d562f26",
+      "company": "Fuze",
+      "title": "Software Engineer",
+      "url": "https://wellfound.com/jobs/2448180-software-engineer",
+      "source": "Wellfound",
+      "location": "Bengaluru",
+      "comp": "",
+      "years_required": 2,
+      "experience": "2 yrs asked",
+      "posted": "",
+      "first_seen": "2026-12-29",
+      "is_new": true
+    },
+    {
+      "id": "87c58cbb95e4",
+      "company": "Headout",
+      "title": "Software Engineer in Test",
+      "url": "https://wellfound.com/jobs/5137546-software-engineer-in-test",
+      "source": "Wellfound",
+      "location": "Bengaluru",
+      "comp": "",
+      "years_required": 1,
+      "experience": "1 yr asked",
+      "posted": "",
+      "first_seen": "2026-12-29",
+      "is_new": true
+    },
+    {
+      "id": "972f732767f6",
+      "company": "ShopNavi",
+      "title": "Backend Developer",
+      "url": "https://wellfound.com/jobs/5434475-frontend-developer-clone",
+      "source": "Wellfound",
+      "location": "Bengaluru",
+      "comp": "",
+      "years_required": 2,
+      "experience": "2 yrs asked",
+      "posted": "",
+      "first_seen": "2026-12-29",
       "is_new": true
     },
     {
@@ -54,6 +96,20 @@
       "experience": "2 yrs asked",
       "posted": "",
       "first_seen": "2026-12-18",
+      "is_new": false
+    },
+    {
+      "id": "2c52c1e00c58",
+      "company": "C3 AI",
+      "title": "Software Engineer - Customer support",
+      "url": "https://wellfound.com/jobs/4644269-software-engineer-customer-support",
+      "source": "Wellfound",
+      "location": "Bengaluru",
+      "comp": "",
+      "years_required": 2,
+      "experience": "2 yrs asked",
+      "posted": "",
+      "first_seen": "2026-12-28",
       "is_new": false
     },
     {
@@ -99,20 +155,6 @@
       "is_new": false
     },
     {
-      "id": "e2d91a832a4c",
-      "company": "FOXO",
-      "title": "Backend Engineer (Python)",
-      "url": "https://wellfound.com/jobs/4383005-backend-engineer-python",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 2,
-      "experience": "2 yrs asked",
-      "posted": "",
-      "first_seen": "2026-10-04",
-      "is_new": false
-    },
-    {
       "id": "845cdd60598f",
       "company": "Glean",
       "title": "Software Engineer - Support Tools ",
@@ -127,20 +169,6 @@
       "is_new": false
     },
     {
-      "id": "8b121cca69fa",
-      "company": "Hiresense.ai",
-      "title": "Agentic AI Backend Engineer",
-      "url": "https://wellfound.com/jobs/5137627-agentic-ai-backend-engineer",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 2,
-      "experience": "2 yrs asked",
-      "posted": "",
-      "first_seen": "2026-12-27",
-      "is_new": false
-    },
-    {
       "id": "c491b4226e8b",
       "company": "IncSkill",
       "title": "Python Backend Heavy + DevOps Engineer",
@@ -152,20 +180,6 @@
       "experience": "2 yrs asked",
       "posted": "",
       "first_seen": "2026-12-23",
-      "is_new": false
-    },
-    {
-      "id": "e5907aa0586f",
-      "company": "Karnival",
-      "title": "Java Back-End Developer (1 to 3 Years) (SAAS Startup)",
-      "url": "https://wellfound.com/jobs/3166446-java-back-end-developer-1-to-3-years-saas-startup",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 1,
-      "experience": "1 yr asked",
-      "posted": "",
-      "first_seen": "2026-12-01",
       "is_new": false
     },
     {
@@ -348,20 +362,6 @@
       "experience": "2 yrs asked",
       "posted": "",
       "first_seen": "2026-12-27",
-      "is_new": false
-    },
-    {
-      "id": "8d7972ccdec7",
-      "company": "Tonbo Imaging Pvt.Ltd",
-      "title": "System Software Engineer",
-      "url": "https://wellfound.com/jobs/4632634-system-software-engineer",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 2,
-      "experience": "2 yrs asked",
-      "posted": "",
-      "first_seen": "2026-12-25",
       "is_new": false
     },
     {
