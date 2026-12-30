@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-29T07:34:06+00:00",
-  "generated_date": "2026-12-29",
+  "generated_at": "2026-12-30T07:00:37+00:00",
+  "generated_date": "2026-12-30",
   "counts": {
     "total": 28,
-    "new_today": 4,
-    "closed_since_last_run": 4,
+    "new_today": 2,
+    "closed_since_last_run": 2,
     "by_source": {
       "Greenhouse": 4,
       "Lever": 3,
@@ -15,59 +15,31 @@
   "note": "Roles filtered to non-senior, non-internship titles in India or remote. Wellfound entries are best-effort scrapes and may be missing if the run was blocked.",
   "jobs": [
     {
-      "id": "84395be8a130",
-      "company": "Commenda",
-      "title": "Software Engineer – Product",
-      "url": "https://wellfound.com/jobs/5101345-software-engineer-product",
+      "id": "5c2d66b23338",
+      "company": "Enview Technologies",
+      "title": "AI Engineer / Software Engineer",
+      "url": "https://wellfound.com/jobs/5431888-ai-engineer-software-engineer",
       "source": "Wellfound",
       "location": "Bengaluru",
       "comp": "",
       "years_required": 2,
       "experience": "2 yrs asked",
       "posted": "",
-      "first_seen": "2026-12-29",
+      "first_seen": "2026-12-30",
       "is_new": true
     },
     {
-      "id": "8f285d562f26",
-      "company": "Fuze",
+      "id": "de624dce8783",
+      "company": "Persius",
       "title": "Software Engineer",
-      "url": "https://wellfound.com/jobs/2448180-software-engineer",
+      "url": "https://wellfound.com/jobs/309142-software-engineer",
       "source": "Wellfound",
       "location": "Bengaluru",
       "comp": "",
       "years_required": 2,
       "experience": "2 yrs asked",
       "posted": "",
-      "first_seen": "2026-12-29",
-      "is_new": true
-    },
-    {
-      "id": "87c58cbb95e4",
-      "company": "Headout",
-      "title": "Software Engineer in Test",
-      "url": "https://wellfound.com/jobs/5137546-software-engineer-in-test",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 1,
-      "experience": "1 yr asked",
-      "posted": "",
-      "first_seen": "2026-12-29",
-      "is_new": true
-    },
-    {
-      "id": "972f732767f6",
-      "company": "ShopNavi",
-      "title": "Backend Developer",
-      "url": "https://wellfound.com/jobs/5434475-frontend-developer-clone",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 2,
-      "experience": "2 yrs asked",
-      "posted": "",
-      "first_seen": "2026-12-29",
+      "first_seen": "2026-12-30",
       "is_new": true
     },
     {
@@ -113,6 +85,20 @@
       "is_new": false
     },
     {
+      "id": "84395be8a130",
+      "company": "Commenda",
+      "title": "Software Engineer – Product",
+      "url": "https://wellfound.com/jobs/5101345-software-engineer-product",
+      "source": "Wellfound",
+      "location": "Bengaluru",
+      "comp": "",
+      "years_required": 2,
+      "experience": "2 yrs asked",
+      "posted": "",
+      "first_seen": "2026-12-29",
+      "is_new": false
+    },
+    {
       "id": "510398b0600f",
       "company": "DisruptZero3",
       "title": "Backend Developer - Rust/Golang [0-2]",
@@ -155,6 +141,20 @@
       "is_new": false
     },
     {
+      "id": "8f285d562f26",
+      "company": "Fuze",
+      "title": "Software Engineer",
+      "url": "https://wellfound.com/jobs/2448180-software-engineer",
+      "source": "Wellfound",
+      "location": "Bengaluru",
+      "comp": "",
+      "years_required": 2,
+      "experience": "2 yrs asked",
+      "posted": "",
+      "first_seen": "2026-12-29",
+      "is_new": false
+    },
+    {
       "id": "845cdd60598f",
       "company": "Glean",
       "title": "Software Engineer - Support Tools ",
@@ -166,6 +166,20 @@
       "experience": "1 yr asked",
       "posted": "2025-03-04",
       "first_seen": "2026-12-16",
+      "is_new": false
+    },
+    {
+      "id": "87c58cbb95e4",
+      "company": "Headout",
+      "title": "Software Engineer in Test",
+      "url": "https://wellfound.com/jobs/5137546-software-engineer-in-test",
+      "source": "Wellfound",
+      "location": "Bengaluru",
+      "comp": "",
+      "years_required": 1,
+      "experience": "1 yr asked",
+      "posted": "",
+      "first_seen": "2026-12-29",
       "is_new": false
     },
     {
@@ -211,34 +225,6 @@
       "is_new": false
     },
     {
-      "id": "bc5e3f05cfa4",
-      "company": "Oribah",
-      "title": "Backend Engineer – Node.js / TypeScript, AWS (Founding Team)",
-      "url": "https://wellfound.com/jobs/5137711-founding-backend-engineer-node-js-typescript-aws-ai-platform-clone",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 2,
-      "experience": "2 yrs asked",
-      "posted": "",
-      "first_seen": "2026-11-28",
-      "is_new": false
-    },
-    {
-      "id": "e8113840d666",
-      "company": "Oribah",
-      "title": "Founding Backend Engineer – Node.js / TypeScript, AWS, AI Platform",
-      "url": "https://wellfound.com/jobs/5137475-founding-backend-engineer-node-js-typescript-aws-ai-platform",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 2,
-      "experience": "2 yrs asked",
-      "posted": "",
-      "first_seen": "2026-11-28",
-      "is_new": false
-    },
-    {
       "id": "a74373549aa3",
       "company": "Rubrik",
       "title": "Software Engineer - Enterprise Apps",
@@ -250,6 +236,20 @@
       "experience": "2 yrs asked",
       "posted": "2026-12-03",
       "first_seen": "2026-12-05",
+      "is_new": false
+    },
+    {
+      "id": "972f732767f6",
+      "company": "ShopNavi",
+      "title": "Backend Developer",
+      "url": "https://wellfound.com/jobs/5434475-frontend-developer-clone",
+      "source": "Wellfound",
+      "location": "Bengaluru",
+      "comp": "",
+      "years_required": 2,
+      "experience": "2 yrs asked",
+      "posted": "",
+      "first_seen": "2026-12-29",
       "is_new": false
     },
     {
