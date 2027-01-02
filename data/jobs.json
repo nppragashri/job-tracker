@@ -1,74 +1,60 @@
 {
-  "generated_at": "2027-01-01T07:28:56+00:00",
-  "generated_date": "2027-01-01",
+  "generated_at": "2027-01-02T06:57:11+00:00",
+  "generated_date": "2027-01-02",
   "counts": {
-    "total": 25,
+    "total": 23,
     "new_today": 3,
-    "closed_since_last_run": 2,
+    "closed_since_last_run": 5,
     "by_source": {
       "Greenhouse": 4,
       "Lever": 3,
       "Ashby": 0,
-      "Wellfound": 18
+      "Wellfound": 16
     }
   },
   "note": "Roles filtered to non-senior, non-internship titles in India or remote. Wellfound entries are best-effort scrapes and may be missing if the run was blocked.",
   "jobs": [
     {
-      "id": "88396df21332",
-      "company": "FreightFox",
-      "title": "Java Backend Engineer( 0-1 yrs Exp only )",
-      "url": "https://wellfound.com/jobs/2607054-java-backend-engineer-0-1-yrs-exp-only",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 0,
-      "experience": "no experience required",
-      "posted": "",
-      "first_seen": "2027-01-01",
-      "is_new": true
-    },
-    {
-      "id": "c48c779cbae4",
-      "company": "Infosys",
-      "title": "Java Backend Developer",
-      "url": "https://wellfound.com/jobs/5450320-java-backend-developer",
+      "id": "2c52c1e00c58",
+      "company": "C3 AI",
+      "title": "Software Engineer - Customer support",
+      "url": "https://wellfound.com/jobs/4644269-software-engineer-customer-support",
       "source": "Wellfound",
       "location": "Bengaluru",
       "comp": "",
       "years_required": 2,
       "experience": "2 yrs asked",
       "posted": "",
-      "first_seen": "2027-01-01",
+      "first_seen": "2027-01-02",
       "is_new": true
     },
     {
-      "id": "de624dce8783",
-      "company": "Persius",
-      "title": "Software Engineer",
-      "url": "https://wellfound.com/jobs/309142-software-engineer",
+      "id": "84395be8a130",
+      "company": "Commenda",
+      "title": "Software Engineer – Product",
+      "url": "https://wellfound.com/jobs/5101345-software-engineer-product",
       "source": "Wellfound",
       "location": "Bengaluru",
       "comp": "",
       "years_required": 2,
       "experience": "2 yrs asked",
       "posted": "",
-      "first_seen": "2027-01-01",
+      "first_seen": "2027-01-02",
       "is_new": true
     },
     {
-      "id": "335b55eac900",
-      "company": "Actioneer",
-      "title": "Software Engineer",
-      "url": "https://wellfound.com/jobs/4878930-software-engineer",
+      "id": "a5ba573ce153",
+      "company": "Swift",
+      "title": "Backend Developer  (Java/MongoDB/K8s/Google Cloud)",
+      "url": "https://wellfound.com/jobs/518795-backend-developer-java-mongodb-k8s-google-cloud",
       "source": "Wellfound",
       "location": "Bengaluru",
       "comp": "",
       "years_required": 2,
       "experience": "2 yrs asked",
       "posted": "",
-      "first_seen": "2026-12-23",
-      "is_new": false
+      "first_seen": "2027-01-02",
+      "is_new": true
     },
     {
       "id": "08317908cf47",
@@ -141,6 +127,20 @@
       "is_new": false
     },
     {
+      "id": "88396df21332",
+      "company": "FreightFox",
+      "title": "Java Backend Engineer( 0-1 yrs Exp only )",
+      "url": "https://wellfound.com/jobs/2607054-java-backend-engineer-0-1-yrs-exp-only",
+      "source": "Wellfound",
+      "location": "Bengaluru",
+      "comp": "",
+      "years_required": 0,
+      "experience": "no experience required",
+      "posted": "",
+      "first_seen": "2027-01-01",
+      "is_new": false
+    },
+    {
       "id": "845cdd60598f",
       "company": "Glean",
       "title": "Software Engineer - Support Tools ",
@@ -166,6 +166,20 @@
       "experience": "2 yrs asked",
       "posted": "",
       "first_seen": "2026-12-23",
+      "is_new": false
+    },
+    {
+      "id": "c48c779cbae4",
+      "company": "Infosys",
+      "title": "Java Backend Developer",
+      "url": "https://wellfound.com/jobs/5450320-java-backend-developer",
+      "source": "Wellfound",
+      "location": "Bengaluru",
+      "comp": "",
+      "years_required": 2,
+      "experience": "2 yrs asked",
+      "posted": "",
+      "first_seen": "2027-01-01",
       "is_new": false
     },
     {
@@ -197,17 +211,17 @@
       "is_new": false
     },
     {
-      "id": "7c4d949a55b2",
-      "company": "ReLearn Labs",
-      "title": "Software Engineer, AI/ML",
-      "url": "https://wellfound.com/jobs/5300430-software-engineer-ai-ml",
+      "id": "de624dce8783",
+      "company": "Persius",
+      "title": "Software Engineer",
+      "url": "https://wellfound.com/jobs/309142-software-engineer",
       "source": "Wellfound",
       "location": "Bengaluru",
       "comp": "",
       "years_required": 2,
       "experience": "2 yrs asked",
       "posted": "",
-      "first_seen": "2026-12-31",
+      "first_seen": "2027-01-01",
       "is_new": false
     },
     {
@@ -222,20 +236,6 @@
       "experience": "2 yrs asked",
       "posted": "2026-12-03",
       "first_seen": "2026-12-05",
-      "is_new": false
-    },
-    {
-      "id": "972f732767f6",
-      "company": "ShopNavi",
-      "title": "Backend Developer",
-      "url": "https://wellfound.com/jobs/5434475-frontend-developer-clone",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 2,
-      "experience": "2 yrs asked",
-      "posted": "",
-      "first_seen": "2026-12-29",
       "is_new": false
     },
     {
@@ -281,20 +281,6 @@
       "is_new": false
     },
     {
-      "id": "e55ad876e0c2",
-      "company": "StackBOX",
-      "title": "Backend Developer (Node.js, Postgres)",
-      "url": "https://wellfound.com/jobs/660656-backend-developer-node-js-postgres",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 2,
-      "experience": "2 yrs asked",
-      "posted": "",
-      "first_seen": "2026-12-23",
-      "is_new": false
-    },
-    {
       "id": "4d4e2cbe672a",
       "company": "SuperApp",
       "title": "Software Engineer, Backend (Early Careers)",
@@ -320,20 +306,6 @@
       "experience": "2 yrs asked",
       "posted": "",
       "first_seen": "2026-12-26",
-      "is_new": false
-    },
-    {
-      "id": "ddfbfa8b6c3e",
-      "company": "Tonbo Imaging Pvt.Ltd",
-      "title": "Software Engineer - Applied Mathematics",
-      "url": "https://wellfound.com/jobs/4632624-software-engineer-applied-mathematics",
-      "source": "Wellfound",
-      "location": "Bengaluru",
-      "comp": "",
-      "years_required": 2,
-      "experience": "2 yrs asked",
-      "posted": "",
-      "first_seen": "2026-12-27",
       "is_new": false
     },
     {
